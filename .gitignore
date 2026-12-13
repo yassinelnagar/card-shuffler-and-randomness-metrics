@@ -39,3 +39,21 @@
 
 # debug information files
 *.dwo
+
+# Build output
+bin/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated experiment output (regenerate with `make run`)
+*_results.csv
+sensitivity_*.csv
+results.csv
+
+# Generated figures (regenerate with tools/plot_results.py)
+fig*.pdf
+fig*.png
