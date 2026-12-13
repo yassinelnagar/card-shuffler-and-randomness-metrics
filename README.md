@@ -1,5 +1,11 @@
 # Card Shuffling and Randomness Metrics
 
+> **Active research project.** This is the simulation and analysis code behind a
+> paper in preparation on randomness-metric disagreement in digital shuffling
+> algorithms. The code is complete and validated against published exact
+> results; the write-up is in progress. Findings below are current as of the
+> run in `results/`, and the limitations section states what is still open.
+
 A C++ harness that simulates four card-shuffling algorithms and measures how
 random the resulting deck is under seven different criteria — then checks
 whether those criteria agree with each other.
@@ -8,7 +14,27 @@ They do not. A deck can satisfy every metric in standard use while remaining
 provably far from uniform, and the disagreements are systematic rather than
 noise: they follow from what class of structure each metric is built to detect.
 
-This is the codebase for a paper in preparation.
+---
+
+## Research status
+
+The work addresses a question raised by the disagreement in the literature over
+how many riffle shuffles randomize a deck — seven by the Bayer-Diaconis total
+variation criterion, six by the Trefethen information-theoretic one. That
+disagreement turns on metric choice rather than on the shuffle itself, which
+raises the question of how far metric choice can be pushed before two criteria
+return opposite verdicts on the same deck.
+
+| | |
+|---|---|
+| **Status** | Code complete and validated; paper in preparation |
+| **Target venues** | arXiv (cs.DS / stat.CO), then a peer-reviewed journal |
+| **Validated against** | Bayer & Diaconis (1992), exact Table 1 values |
+| **Still open** | Full-scale production run, parameter sensitivity sweep, empirical error bars |
+
+This repository is the complete computational component. It is not a snapshot
+of a finished study — the analysis is ongoing, and the conclusions recorded
+here are those the current code and run support.
 
 ---
 
